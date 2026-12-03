@@ -1,4 +1,4 @@
-<img width="475" height="457" alt="WhatsApp Image 2026-12-03 at 7 48 19 PM 6 1" src="https://github.com/user-attachments/assets/952a5c0d-9d78-4cbf-a44d-d5be4d807db2" />
+
 # EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
 
 ## DATE:
